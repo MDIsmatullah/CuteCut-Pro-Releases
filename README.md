@@ -1,178 +1,81 @@
-<div align="center">
+CuteCut Pro — Free Offline 4K Video Editor & AI Quran Studio (Official Downloads)
 
-# 🎬 CUTECUT PRO
-### The Next-Gen Desktop Video Editor & Islamic Media Studio
 
-[![Get it from the Snap Store](https://snapcraft.io/static/images/badges/en/snap-store-black.svg)](https://snapcraft.io/cutecut-pro)
-[![Snap Status](https://snapcraft.io/cutecut-pro/badge.svg)](https://snapcraft.io/cutecut-pro)
-[![Release](https://img.shields.io/github/v/release/MDIsmatullah/CuteCut-Pro?color=blue&logo=github)](https://github.com/MDIsmatullah/CuteCut-Pro/releases)
-[![License: Non-Commercial](https://img.shields.io/badge/License-Non--Commercial%20%2F%20No--Sale-red.svg)](LICENSE)
-[![Platform](https://img.shields.io/badge/Platform-Linux%20%7C%20Windows%20%7C%20Web-orange)](https://github.com/MDIsmatullah/CuteCut-Pro)
 
-**A professional, offline-first multitrack video editing suite with real-time FFmpeg processing, dynamic audio waveforms, and dedicated Quran scripture synchronization.**
+CuteCut Pro is a free, offline-capable 1080p & 4K multi-track video editor and AI Quran Recitation Video Maker for Windows, macOS, Linux, Android, and Web—with no watermark, no subscription, and hardware-accelerated WebAssembly + GPU rendering.
+• Use Online Instantly (No Download): https://cutecutpro.com/editor
+• Official Website & Tutorials: https://cutecutpro.com
+• All Releases & Checksums: GitHub Releases
 
-</div>
+Direct Downloads — CuteCut Pro v2.6.6 (Latest)
 
----
+Click your operating system below to download the official installer directly:
 
-## 📥 Installation Guide
+Platform	Direct Download Link (v2.6.6)	Format & Architecture	System Requirements
+Windows
+	Download CuteCut Pro Setup (576 MB)	.exe Installer (x64)	Windows 10 / Windows 11 (64-bit)
+macOS
+	Download CuteCut Pro DMG (503 MB)	.dmg Disk Image (arm64)	macOS 12+ (Apple Silicon M1/M2/M3/M4)
+Linux (Universal)
+	Download CuteCut Pro AppImage (826 MB)	.AppImage (x86_64)	Ubuntu, Debian, Fedora, Arch, Mint
+Linux (Debian/Ubuntu)
+	Download CuteCut Pro DEB (637 MB)	.deb Package (amd64)	Ubuntu 20.04+ / Debian 11+
+Android
+	Download CuteCut Pro APK (79.4 MB)	Signed .apk (arm64-v8a)	Android 7.0+ (Also on Google Play)
+Web Browser (PWA)
+	Open Web Video Editor (Free)	Progressive Web App	Chrome, Edge, Brave, Safari
 
-### 🐧 1. Linux Installation (Snap Store - Recommended)
+Direct Downloads — CuteCut Pro v2.6.6 (Latest)Export to Sheets
 
-Install with a single command on Ubuntu, Debian, Fedora, Manjaro, Arch Linux, Linux Mint, and all snap-supported distributions:
+Why Creators Choose CuteCut Pro
 
-```bash
-# Install stable release from Snap Store
-sudo snap install cutecut-pro
+• 100% Free & No Watermark: Export full 1080p Full HD and 4K Ultra HD MP4 videos without watermarks, paywalls, or forced cloud uploads.
+• Hardware-Adaptive Pro Export Engine (1.4x–2.5x Real-Time): Powered by a C++ WebAssembly & OpenGL/WebGL GPU compositor and WebCodecs hardware encoding that automatically scales to your CPU cores, RAM, and GPU (Lite, Standard, and Pro tiers).
+• Large-File Streaming MP4 Export (12 GB+): Fragmented 64-bit MP4 muxing writes chunks directly to disk—export 2 to 4+ hour videos smoothly without browser memory crashes.
+• AI Quran Video Maker & Wasl Subtitle Sync: Automatically align Arabic Quran verses (Ayahs) with word-level Wasl precision and multi-language translations (Urdu, English, Hindi, Indonesian, Turkish, French, and more) directly to recitation audio waveforms.
+• Complete Offline Video Editing Suite: Multi-track timeline, video overlays, chroma key, LUT color grading, keyframes, transitions, custom fonts, and local audio extraction.
 
-# (Optional) For testing edge/nightly builds
-sudo snap install cutecut-pro --edge
-```
+Installation Guide
 
-#### Connect Necessary Hardware Permissions:
-```bash
-# Allow audio capture & microphone
-sudo snap connect cutecut-pro:audio-record
 
-# Allow hardware camera access
-sudo snap connect cutecut-pro:camera
+Windows (Windows 10 / 11)
 
-# Allow removable storage / USB access (optional)
-sudo snap connect cutecut-pro:removable-media
-```
+1. Download CuteCut.Pro.Setup.2.6.6.exe.
+2. Double-click the installer and follow the setup wizard.
+3. Launch CuteCut Pro from your Desktop or Start Menu.
+(Windows Package Manager: winget install CuteCutPro.CuteCutPro)
 
----
+macOS (Apple Silicon)
 
-### 📦 2. Linux Debian / Ubuntu (.deb Package)
+1. Download CuteCut.Pro-2.6.6-arm64.dmg.
+2. Open the .dmg file and drag CuteCut Pro to Applications.
 
-Download the latest `.deb` file from [GitHub Releases](https://github.com/MDIsmatullah/CuteCut-Pro/releases):
+Linux (Ubuntu / Debian / Fedora / Arch)
 
-```bash
-# After downloading the current cutecut-pro_<version>_amd64.deb asset:
-cd ~/Downloads
+• Using .AppImage:bash
+chmod +x CuteCut.Pro-2.6.6.AppImage
+./CuteCut.Pro-2.6.6.AppImage
+Use code with caution.
+• Using .deb (Ubuntu / Debian / Linux Mint):bash
+sudo apt install ./cutecut-pro_2.6.6_amd64.deb
+Use code with caution.
 
-# Install the package
-sudo dpkg -i ./cutecut-pro_*_amd64.deb
+Android (APK / Google Play)
 
-# Fix any missing dependencies if prompted
-sudo apt-get install -f
-```
+1. Download CuteCut-Pro-v2.6.6.apk or install CuteCut Pro from Google Play Store.
+2. Allow installation from your browser/file manager if prompted and open CuteCut Pro.
 
----
+Frequently Asked Questions (FAQ)
 
-### 🚀 3. Universal Linux AppImage (No Installation Required)
+Is CuteCut Pro completely free without a watermark?
+Yes. CuteCut Pro exports clean 1080p and 4K MP4 videos with zero watermarks on Web, Windows, macOS, Linux, and Android.
+Does CuteCut Pro work offline?
+Yes. All video decoding, GPU compositing, subtitle rendering, and hardware MP4 encoding run 100% locally on your device—no internet connection is required after installation.
+Can I export long 1-hour to 4-hour videos?
+Yes. CuteCut Pro uses 64-bit fragmented MP4 streaming (12 GB+ safe) so multi-hour recitations, podcasts, and lectures export cleanly without running out of RAM.
 
-Download and run directly on any Linux distribution without root privileges:
+Official Links & Support
 
-```bash
-# Download the current AppImage asset from the latest GitHub Release:
-# https://github.com/MDIsmatullah/CuteCut-Pro/releases
-
-# Make it executable
-chmod +x ./CuteCut.Pro-*.AppImage
-
-# Run CUTECUT PRO
-./CuteCut.Pro-*.AppImage
-```
-
----
-
-### 🪟 4. Windows Installation (.exe)
-
-1. Go to [Latest GitHub Releases](https://github.com/MDIsmatullah/CuteCut-Pro/releases/latest).
-2. Download the latest `CuteCut.Pro.Setup.<version>.exe` installer or portable package from the release assets.
-3. Double-click the installer and launch CUTECUT PRO from your Start Menu.
-
----
-
-### 💻 5. Build and Run from Source (Developers)
-
-```bash
-# Clone the repository
-git clone https://github.com/MDIsmatullah/CuteCut-Pro.git
-
-# Navigate into project directory
-cd CuteCut-Pro
-
-# Install dependencies
-npm install
-
-# Start the interactive development server
-npm run dev
-
-# Build production desktop installers
-npm run dist:all
-```
-
-The runtime WebAssembly renderer is checked in so a fresh clone can run without
-rebuilding it. If you change the native timeline renderer, install CMake and the
-Emscripten SDK (`emcc` and `emcmake`), run `npm run build:wasm-renderer`, then
-commit the updated files in `public/wasm/`.
-
-#### Live Pexels and Pixabay stock search
-
-Live Pexels and Pixabay searches require API keys. Copy `.env.example` to `.env`,
-add the keys from your Pexels/Pixabay developer accounts, then restart `npm run dev`:
-
-```dotenv
-PEXELS_API_KEY=your_pexels_key
-PIXABAY_API_KEY=your_pixabay_key
-```
-
-Keep these keys server-side: do not prefix them with `VITE_` or add them to client
-build settings, because browser-bundled keys are public. The “Both” search can use
-Wikimedia Commons without either key; choosing Pexels or Pixabay directly requires
-that provider's key.
-
----
-
-## 🔄 Updating & Uninstallation
-
-### To Update:
-```bash
-# Update Snap package to the latest version
-sudo snap refresh cutecut-pro
-```
-
-### To Uninstall:
-```bash
-# Uninstall Snap package
-sudo snap remove cutecut-pro
-
-# Or uninstall Debian package (.deb)
-sudo apt remove cutecut-pro
-```
-
----
-
-## Pro License
-Purchase CuteCut Pro through the verified [Gumroad checkout](https://8327535504967.gumroad.com/l/cutecut-pro). Do not use any previously shown bank, phone, wallet, or other unverified payment details.
-
----
-
-## ✨ Key Features & Capabilities
-- **Multitrack Timeline:** Layer video, audio, text overlays, keyframes, dynamic transitions, and speed curves.
-- **Quran AI & Micro-Sync:** Arabic Uthmani typography with Urdu & English synchronized verse alignment.
-- **5 Dynamic Audio Visualizers:** Real-time audio waveform spectrum generation for podcasts and recitations.
-- **Cinematic Filters & FX:** Chroma key (Green Screen), VHS Retro, Glitch, Vignette, and Color Grading.
-- **Hardware-Accelerated Engine:** GPU-optimized rendering supporting 1080p and high-bitrate 4K 60 FPS exports.
-- **Offline & Private:** Video export uses the bundled FFmpeg engine locally in the browser, Android WebView, or desktop app; exports do not require a cloud render service.
-
----
-
-## 🤝 Support & Community
-- **Official Website:** [CuteCutPro.com](https://cutecutpro.com)
-- **Bug Reports & Feature Requests:** [GitHub Issues](https://github.com/MDIsmatullah/CuteCut-Pro/issues)
-- **Snap Store Listing:** [snapcraft.io/cutecut-pro](https://snapcraft.io/cutecut-pro)
-- **AppImageHub Catalog:** [AppImageHub](https://appimage.github.io)
-- **Email:** `aasmatallah@gmail.com`
-
----
-
-## 📜 License & Usage Policy
-CuteCut Pro is **Source-Available under a Strict Non-Commercial License** (Copyright © 2026 Asmatullah Developer).
-- ✅ **Permitted:** Anyone may clone, study, inspect, fork, and use this software for **personal and educational non-commercial purposes**.
-- ❌ **Strictly Prohibited:** Selling, reselling, sublicensing, repackaging for paid distribution, or commercially monetizing this codebase or its binaries without express written authorization from the Author.
-- See full terms in the [LICENSE](LICENSE) file.
-
----
+• Launch Online Editor: https://cutecutpro.com/editor
+• Release Notes & Updates: https://cutecutpro.com/updates/
+• Report Bugs or Request Features: GitHub Issues
